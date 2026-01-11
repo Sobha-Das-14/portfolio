@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobha Das — Web Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f8f9fa;
+            color: #333;
+        }
+        header {
+            background: #1b1b1b;
+            color: #fff;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+        header p {
+            font-size: 18px;
+            margin-top: 8px;
+        }
+        .container {
+            padding: 30px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .section-title {
+            font-size: 28px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 15px;
+        }
+        .card-content h3 {
+            margin: 0 0 8px;
+            font-size: 20px;
+        }
+        .card-content a {
+            text-decoration: none;
+            color: #1b1b1b;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 8px;
+        }
+        .services, .contact {
+            margin-top: 40px;
+        }
+        .services ul {
+            list-style: disc;
+            margin-left: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: #fff;
+            margin-top: 40px;
+        }
+        a.btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #1b1b1b;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        a.btn:hover {
+            background: #444;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sobha Das</h1>
+    <p>Web Designer & Frontend Developer — Clean & Responsive Websites</p>
+</header>
+
+<div class="container">
+
+    <!-- Portfolio -->
+    <section>
+        <h2 class="section-title">My Work / Demos</h2>
+        <div class="portfolio-grid">
+
+            <!-- Demo 1 -->
+            <div class="card">
+                <img src="https://sobha-das-14.github.io/gym-website-demo/assets/hero.jpg" alt="Gym Demo">
+                <div class="card-content">
+                    <h3>Gym Website Demo</h3>
+                    <p>A modern gym & fitness layout with services, plans & contact.</p>
+                    <a class="btn" href="https://sobha-das-14.github.io/gym-website-demo/" target="_blank">View Live</a>
+                </div>
+            </div>
+
+            <!-- Demo 2 -->
+            <div class="card">
+                <img src="https://sobha-das-14.github.io/local-cafe-demo/assets/hero.jpg" alt="Cafe Demo">
+                <div class="card-content">
+                    <h3>Local Cafe Website Demo</h3>
+                    <p>A cozy cafe site with menu, offers & contact section.</p>
+                    <a class="btn" href="https://sobha-das-14.github.io/local-cafe-demo/" target="_blank">View Live</a>
+                </div>
+            </div>
+
+            <!-- Demo 3 -->
+            <div class="card">
+                <img src="https://sobha-das-14.github.io/local-shop-website-demo/assets/hero.jpg" alt="Shop Demo">
+                <div class="card-content">
+                    <h3>Local Shop Website Demo</h3>
+                    <p>Responsive shop site to showcase products & services.</p>
+                    <a class="btn" href="https://sobha-das-14.github.io/local-shop-website-demo/" target="_blank">View Live</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services">
+        <h2 class="section-title">Services I Offer</h2>
+        <ul>
+            <li>Custom Website Design (Responsive & Clean)</li>
+            <li>Business Landing Pages & Shop Sites</li>
+            <li>Frontend (HTML / CSS / JavaScript)</li>
+            <li>GitHub Pages Hosting Setup</li>
+        </ul>
+    </section>
+
+    <!-- Pricing -->
+    <section class="services">
+        <h2 class="section-title">Pricing</h2>
+        <ul>
+            <li><strong>Starter Website Package:</strong> ₹5,000</li>
+            <li>Includes design + responsive layout + live deployment</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <p>If you’re interested in a website for your business, send me an email:</p>
+        <p><strong>Email:</strong> <a href="mailto:your-email@example.com">sobha8052@gmail.com</a></p>
+    </section>
+
+</div>
+
+<footer>
+    &copy; 2026 Sobha Das — All Rights Reserved
+</footer>
+
+</body>
+</html>
